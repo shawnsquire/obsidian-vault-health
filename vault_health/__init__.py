@@ -1,0 +1,1 @@
+"""Obsidian vault health checker."""

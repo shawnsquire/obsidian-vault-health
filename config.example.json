@@ -1,0 +1,51 @@
+{
+  "vault_path": "/home/shawn/documents/obsidian/Main",
+  "output_path": "90 - Maintenance/Vault Health Report.md",
+  "exclude_folders": [
+    "02 - Periodic",
+    "80 - Archive",
+    "90 - Maintenance",
+    "95 - System",
+    "99 - Templates",
+    "99 - Scripts"
+  ],
+  "checks": {
+    "orphans": {
+      "enabled": true
+    },
+    "broken_links": {
+      "enabled": true
+    },
+    "empty_notes": {
+      "enabled": true,
+      "min_body_chars": 50
+    },
+    "stale_inbox": {
+      "enabled": true,
+      "inbox_folder": "01 - Inbox",
+      "max_age_days": 14
+    },
+    "frontmatter": {
+      "enabled": true,
+      "rules": [
+        {
+          "folder": "10 - Project",
+          "match": "folder_name_equals_file_name",
+          "required_tags": ["#project-page"]
+        }
+      ]
+    },
+    "duplicates": {
+      "enabled": true
+    },
+    "large_files": {
+      "enabled": true,
+      "threshold_mb": 5,
+      "include_extensions": ["pdf", "png", "jpg", "jpeg", "gif", "mp4", "zip"]
+    },
+    "filenames": {
+      "enabled": true,
+      "illegal_pattern": "[\\\\/*?:\"<>|]"
+    }
+  }
+}
